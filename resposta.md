@@ -25,3 +25,10 @@ Por fim, o pecado horrível da menina foi demais para ela suportar. Ela me deixo
 O peso de seus atos a assombra até hoje. Ela me despreza, e não a culpo.
 Por favor, se puder... mostre-lhe respeito onde eu falhei.
 
+Um dia glorioso.
+Feitos de bravura desta magnitude são lendários. Desta época, apenas a Bruxa, Braelor e eu podemos nos comparar.
+A Providência era talvez uma das deusas mais perversas, obcecada pela purificação através da destruição.
+Seus adoradores viam pouco valor na vida. A dor não era um preço que se sentiam justificados em pagar.
+A Deusa Profanada prometeu a seus seguidores que acabaria com a desigualdade reduzindo todos a cinzas sem feições.
+Aqueles que a devotavam eram fracos de vontade, contudo, ela reinava como uma das deusas mais poderosas.
+Talvez fosse sua natureza facilmente influenciável que lhe permitia extrair tanto poder deles…
